@@ -1,0 +1,6 @@
+# Greeting Function
+def greeting(name):
+    return f"Hello, {name}!"
+
+result1 = greeting("Sanidhya")
+print(result1)
